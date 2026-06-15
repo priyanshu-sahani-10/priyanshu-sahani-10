@@ -123,10 +123,4 @@ A full-stack charity fundraising platform where users subscribe, submit golf sco
 
 ---
 
-### 📫 Connect with Me
 
-- 📧 Email: priyanshusahani2341@gmail.com
-- 💼 LinkedIn: [Priyanshu Sahani](https://www.linkedin.com/in/priyanshu-sahani-b9a154282)
-- 📱 Phone: +91-8369601243
-
-<p align="center"><i>⭐️ From <a href="https://github.com/priyanshu-sahani-10">priyanshu-sahani-10</a></i></p>
