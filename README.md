@@ -14,7 +14,7 @@ Building scalable web applications, AI-powered products, and solving algorithmic
 
 - 🎓 B.Tech student at **Motilal Nehru National Institute of Technology Allahabad** (CPI: 8.51) — Batch 2023-2027
 - 💻 Passionate about building scalable full-stack applications, integrating AI, and solving real-world problems.
-- 🏆 **LeetCode Knight** (Max Rating 1960) | **Codeforces Pupil** (Max Rating 1386) | **CodeChef 3-Star**
+- 🏆 **LeetCode Knight** (Max Rating 1982) | **Codeforces Specialist** (Max Rating 1434) | **CodeChef 3-Star**
 - 🌱 Currently exploring advanced backend architectures, system design, real-time systems, and DSA
 
 ---
